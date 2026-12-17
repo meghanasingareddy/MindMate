@@ -88,8 +88,8 @@ serve(async (req) => {
         
         if (sentiment?.label === 'CRISIS') {
           responses = [
-            "I'm really concerned about what you're going through. You don't have to face this alone. Please reach out to a crisis helpline immediately.",
-            "Your safety is the most important thing. Please contact emergency services or a crisis hotline immediately. You matter, and there are people who want to help you.",
+            "I'm really concerned about what you're sharing, and I'm glad you told me. Please contact a helpline immediately — they are free, confidential and available 24/7: call or text 988 (Suicide & Crisis Lifeline, US & Canada), text HOME to 741741 (Crisis Text Line, US), call 14416 (Tele-MANAS, India), call 116 123 (Samaritans, UK & Ireland), or call 112/911 for emergency services if you feel unsafe right now. You matter, and trained people are ready to listen.",
+            "Your safety is the most important thing. Please call or text 988 (US & Canada), 14416 (India Tele-MANAS), or 116 123 (UK & Ireland Samaritans) right now, text HOME to 741741 in the US, or dial 112/911 for emergency services. You matter, and there are people who want to help you through this.",
           ];
         } else if (sentiment?.label === 'NEGATIVE') {
           responses = [
