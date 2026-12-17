@@ -19,7 +19,7 @@ Mental health support is often inaccessible, expensive, or uncomfortable to seek
 
 ## Features
 
-### 💬 AI Chatbot
+###  AI Chatbot
 * Natural, free-text conversations — no predefined questions needed
 * **Emotion & sentiment analysis on every message** — primary + secondary emotion (anxiety, sadness, anger, stress, loneliness, self-doubt, happiness…), sentiment and intensity (low/moderate/high), shown privately next to your message
 * Context memory: topics (academics, career pressure, family, relationships, sleep, money, health, self-confidence), your name, previous mood, and pending offers (e.g. “yes” after a breathing offer starts the exercise)
@@ -29,27 +29,27 @@ Mental health support is often inaccessible, expensive, or uncomfortable to seek
 * Multiple saved conversations: search, rename, pin, delete, export, organize by date — plus a “Save chat history” off-switch
 * Works fully offline: the response engine (`src/lib/chatEngine.ts`) runs in the browser, no LLM API key required
 
-### 📅 Daily Mood Check-ins & 📊 Mood Analytics
+###  Daily Mood Check-ins & 📊 Mood Analytics
 * Emoji mood selector, 1–10 intensity scale, multiple emotion tags, personal notes, morning/evening check-ins
 * Mood calendar and full check-in history
 * Weekly & monthly charts, emotion-distribution pie chart, check-in/positive streaks
 * Weekly emotional story, week-over-week comparison, recurring stress patterns, mood↔activity links from your notes
 
-### 🧘 Guided Exercises & Relaxation
+###  Guided Exercises & Relaxation
 * Breathing exercises (box breathing, 4-7-8, guided) with animated timer
 * Guided meditation, 5-4-3-2-1 grounding, progressive muscle relaxation
 * Gratitude journal, affirmations matched to your emotion, mindful breaks, sleep hygiene tips
 
-### 📓 Personal Journal
+###  Personal Journal
 * Create/edit/delete entries, date-wise history, search, daily writing prompts
 * Private emotion tags and summaries — journal analysis is **consent-gated** (off by default)
 
-### 👤 Profile, Goals & Reminders
+###  Profile, Goals & Reminders
 * **Google sign-in with Firebase Authentication** and email sign-in with Supabase Auth
 * Preferred name, region (prioritizes your local crisis helpline), communication style (gentle/direct/brief)
 * Wellness goals, daily check-in / journaling / wellness reminders, light & dark mode
 
-### 🛡️ Safety & Privacy
+###  Safety & Privacy
 * Crisis detection (self-harm/suicidal language) responds with **real helplines** — call/text **988** (US/Canada), text **HOME to 741741** (US Crisis Text Line), **14416** (India Tele-MANAS), **116 123** (UK/Ireland Samaritans), **112/911** emergency — as tappable Call/Text buttons
 * Local-first data: chats, mood entries and journal live on your device; export (JSON/Markdown) or delete everything anytime from Profile settings
 * MindMate never diagnoses and is not a replacement for professional care
