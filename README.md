@@ -54,7 +54,8 @@ npm run dev
 
 ## Preview
 
-![MindMate Preview](./public/preview.png)
+<img width="1898" height="939" alt="2026-04-21T12-40-07 699Z" src="https://github.com/user-attachments/assets/0676e332-3ccb-4f34-a6ed-c0b6ab381e90" />
+
 
 ---
 
