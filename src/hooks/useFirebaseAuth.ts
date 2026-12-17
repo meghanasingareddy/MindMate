@@ -10,7 +10,7 @@ import { createGoogleProvider, firebaseAuth } from "@/lib/firebase";
 /**
  * Firebase Google sign-in state.
  *
- * Prerequisites (one-time, in Firebase Console for project mindmate-9975):
+ * Prerequisites (one-time, in Firebase Console for project mindmate-chat-9975):
  * Authentication → Get started → Sign-in method → Google → Enable → Save,
  * and add your domains under Authentication → Settings → Authorized domains.
  * Until the provider is enabled, signInWithGoogle throws

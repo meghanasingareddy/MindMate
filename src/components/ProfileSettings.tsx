@@ -81,7 +81,7 @@ export const ProfileSettings = ({ profile, onUpdateProfile, onDataWiped }: Profi
       const code = (err as { code?: string })?.code ?? "";
       if (code === "auth/operation-not-allowed" || code === "auth/configuration-not-found") {
         setFirebaseError(
-          "Google sign-in is not enabled yet for this Firebase project. In Firebase Console (mindmate-9975) → Authentication → Sign-in method → Google → Enable → Save, then try again.",
+          "Google sign-in is not enabled yet for this Firebase project. In Firebase Console (mindmate-chat-9975) → Authentication → Get started (if shown) → Sign-in method → Google → Enable → Save, then try again.",
         );
       } else if (code === "auth/unauthorized-domain") {
         setFirebaseError(

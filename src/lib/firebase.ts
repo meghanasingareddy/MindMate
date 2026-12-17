@@ -1,6 +1,7 @@
 // Firebase app + Auth (Google sign-in).
 //
-// Project: mindmate-9975 (created for MindMate). The web config below is
+// Project: mindmate-chat-9975 (created for MindMate, owned by the same
+// Google account used in the Firebase console). The web config below is
 // NOT secret — Firebase web apiKeys are public identifiers; access is
 // controlled by (a) enabling the Google provider in Firebase Console →
 // Authentication → Sign-in method, and (b) the Authorized domains list
@@ -12,14 +13,15 @@ import { getApp, getApps, initializeApp, type FirebaseApp } from "firebase/app";
 import { getAuth, GoogleAuthProvider, type Auth } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: import.meta.env.VITE_FIREBASE_API_KEY ?? "AIzaSyD82HqyPmAMOCjHNz6N1EIJuFBAyYFQvzU",
-  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN ?? "mindmate-9975.firebaseapp.com",
-  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID ?? "mindmate-9975",
-  storageBucket: import.meta.env.VITE_FIREBASE_STORAGE_BUCKET ?? "mindmate-9975.firebasestorage.app",
+  apiKey: import.meta.env.VITE_FIREBASE_API_KEY ?? "AIzaSyAGqPgGJvOsjnycQsRTakMpRFymUACBiF0",
+  authDomain: import.meta.env.VITE_FIREBASE_AUTH_DOMAIN ?? "mindmate-chat-9975.firebaseapp.com",
+  projectId: import.meta.env.VITE_FIREBASE_PROJECT_ID ?? "mindmate-chat-9975",
+  storageBucket:
+    import.meta.env.VITE_FIREBASE_STORAGE_BUCKET ?? "mindmate-chat-9975.firebasestorage.app",
   messagingSenderId:
-    import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID ?? "190720432907",
+    import.meta.env.VITE_FIREBASE_MESSAGING_SENDER_ID ?? "283772393571",
   appId:
-    import.meta.env.VITE_FIREBASE_APP_ID ?? "1:190720432907:web:5677605f692479c738a00e",
+    import.meta.env.VITE_FIREBASE_APP_ID ?? "1:283772393571:web:2efbae28c711d3e53f8056",
 };
 
 export const isFirebaseConfigured = Boolean(firebaseConfig.apiKey && firebaseConfig.projectId);
